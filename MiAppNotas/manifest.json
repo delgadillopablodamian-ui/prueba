@@ -1,0 +1,9 @@
+{
+    "name": "Mis Notas",
+    "short_name": "Notas",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
+    "icons": []
+}
